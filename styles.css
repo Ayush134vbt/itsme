@@ -318,7 +318,8 @@ body.cursor-label .cursor-ring::after { opacity: 1; color: var(--ink); }
 .intro-on body { overflow: hidden; }
 #intro.out { opacity: 0; pointer-events: none; }
 #intro { overflow: hidden; }
-#intro .intro-clip { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+/* fills the whole screen on every device (phones crop the sides; the dragon stays centred) */
+#intro .intro-clip { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 48% 50%; image-rendering: pixelated; }
 .intro-skip { position: absolute; left: 0; right: 0; bottom: 22px; text-align: center; font: 600 11px/1 var(--body); letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 255, 255, .4); }
 
 /* ---------- Cosmic hero background ---------- */

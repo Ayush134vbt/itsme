@@ -1049,7 +1049,6 @@ if (artWrap && artImg) {
   // assets/intro.png is an animated PNG set to play once and hold its last frame
   const img = new Image();
   img.className = 'intro-clip'; img.alt = '';
-  img.style.objectFit = window.innerWidth / window.innerHeight >= 1.2 ? 'cover' : 'contain';
   img.onload = () => { intro.insertBefore(img, intro.firstChild); timer = setTimeout(finish, PLAY_MS); };
   img.onerror = finish;
   img.src = 'assets/intro.png?' + Date.now();
