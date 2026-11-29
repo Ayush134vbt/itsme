@@ -11,7 +11,7 @@ The site opens with a pixel-art clip of the seven dragon balls summoning Shenron
 A canvas night sky with a big orange moon, scrolling mountain ridges and kid Goku flying across on the Nimbus cloud.
 
 ### Home
-- **Headline and intro:** "Data Science & Psychology" and a one-line description, on a navy night sky with stippled clouds along the bottom (`assets/hero-clouds-tile.jpg`).
+- **Headline and intro:** "Data Analyst, with a psychology background" and a one-line description, on a navy night sky with stippled clouds along the bottom (`assets/hero-clouds-tile.jpg`).
 - **Buttons:** *View my work* (jumps to the projects) and *Download resume* (downloads `assets/AyushCV.pdf`).
 - **Connect with me:** GitHub, LinkedIn and email. LinkedIn and email use pop-art pictures (`assets/linkedin-pop.svg`, `assets/email-mailbox.jpg`). Clicking the mailbox copies the email address.
 - **Photo:** `assets/ayush.jpg` in a frame with a lime offset backdrop. A purple code-style card over the photo lists the skills (Python, R, SQL, Power BI, Excel). Both lift and animate gently on hover.

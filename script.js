@@ -324,6 +324,21 @@ if (artWrap && artImg) {
   };
   if (artImg.complete) place(); else artImg.addEventListener('load', place);
   window.addEventListener('resize', place);
+
+  // only the clouds react to the cursor: swing the swirl around its centre as the pointer moves across the painting
+  if (!isTouch && !prefersReducedMotion) {
+    artWrap.addEventListener('mousemove', (e) => {
+      const r = artWrap.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      artWrap.style.setProperty('--spin-o', `${(x - y * 0.5) * 18}deg`);
+      artWrap.style.setProperty('--spin-i', `${(x - y * 0.5) * 40}deg`);
+    });
+    artWrap.addEventListener('mouseleave', () => {
+      artWrap.style.removeProperty('--spin-o');
+      artWrap.style.removeProperty('--spin-i');
+    });
+  }
 }
 
 
