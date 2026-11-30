@@ -5,17 +5,17 @@ This is my personal portfolio built with plain HTML, CSS and JavaScript. It mixe
 ## What's on the page
 
 ### Intro animation
-The site opens with a pixel-art clip of the seven dragon balls summoning Shenron (`assets/intro.png`, an animated PNG of about 6 seconds). Click or press any key to skip. It plays once per browser session and is skipped for visitors who prefer reduced motion.
+The site opens with a pixel-art clip of the seven dragon balls summoning Shenron (`assets/intro.png`, an animated PNG of about 6 seconds). It fills the whole screen (on phones the sides are cropped), and an anime-style subtitle, "Welcome!", fades in under Shenron. Click, tap or press any key to skip. It plays once per browser session and is skipped for visitors who prefer reduced motion.
 
 ### Header
 A canvas night sky with a big orange moon, scrolling mountain ridges and kid Goku flying across on the Nimbus cloud.
 
 ### Home
-- **Headline and intro:** "Data Analyst, with a psychology background" and a one-line description, on a navy night sky with stippled clouds along the bottom (`assets/hero-clouds-tile.jpg`).
+- **Headline and intro:** "Data Analyst, with a psychology background" in tilted, comic-style 3D lettering, and a short description, on a navy night sky with stippled clouds along the bottom (`assets/hero-clouds-tile.jpg`).
 - **Buttons:** *View my work* (jumps to the projects) and *Download resume* (downloads `assets/AyushCV.pdf`).
 - **Connect with me:** GitHub, LinkedIn and email. LinkedIn and email use pop-art pictures (`assets/linkedin-pop.svg`, `assets/email-mailbox.jpg`). Clicking the mailbox copies the email address.
 - **Photo:** `assets/ayush.jpg` in a frame with a lime offset backdrop. A purple code-style card over the photo lists the skills (Python, R, SQL, Power BI, Excel). Both lift and animate gently on hover.
-- **Painting:** a painted street under a swirling spiral cloud (`assets/buildings-clouds.jpg`) with wavy, hand-drawn edges. The swirl spins on hover.
+- **Painting:** a painted street under a swirling spiral cloud (`assets/buildings-clouds.jpg`) with wavy, hand-drawn edges. On hover, the clouds in the swirl turn and follow the cursor while the rest of the painting stays still.
 
 ### Projects
 - **Background:** a Planet Namek landscape (`assets/namek.jpg`).
@@ -53,6 +53,7 @@ personal_website/
     ├── intro.png              dragon ball intro animation
     ├── linkedin-pop.svg       LinkedIn link picture
     ├── namek.jpg              projects background
+    ├── og-image.jpg           link preview picture (1200×630 crop of the photo)
     └── sql-illustration.svg   project artwork
 ```
 
@@ -63,13 +64,15 @@ You only need a web browser. Optionally, use VS Code with the **Live Server** ex
 1. Open the project folder in VS Code.
 2. Open `index.html` in your browser, or right-click it and choose **Open with Live Server**.
 
-No install command or build step is required. The fonts load from Google Fonts (DM Sans, Syne, Space Mono, Archivo Black, Bangers, Press Start 2P, Comic Neue, Patrick Hand and Fraunces), so an internet connection is needed for them. Fallback fonts are used otherwise.
+No install command or build step is required. The fonts load from Google Fonts (DM Sans, Anton, Ubuntu, Syne, Space Mono, Archivo Black, Bangers, Press Start 2P, Comic Neue, Patrick Hand and Fraunces), so an internet connection is needed for them. Fallback fonts are used otherwise.
 
 ## Where to change things
 
 | What | Where |
 | --- | --- |
 | Headline and description | `index.html`, inside `<div class="intro">` |
+| Intro subtitle | Text: `index.html`, `intro-caption`. Timing: `script.js`, the "Dragon ball intro" block |
+| Link preview (title, description, picture) | `index.html`, the `og:` and `twitter:` tags. The picture is `assets/og-image.jpg`, a separate file, so update it too if you change your photo |
 | GitHub, LinkedIn and email links | `index.html`, inside `<ul class="intro-connect">` |
 | Skills card | `index.html`, inside `<div class="intro-code">` |
 | Photo | Replace `assets/ayush.jpg` (keep the filename) |
@@ -86,8 +89,8 @@ Project links currently point to:
 - `https://github.com/Ayush134vbt/bike_sharing_demand_analysis`
 - `https://github.com/Ayush134vbt/ecommerce_sql_analysis`
 
-## Publishing with Cloudflare Pages
+## Publishing
 
-This is a static site, so it needs no framework or build process. Push the folder to a GitHub repository and connect it to Cloudflare Pages. Use the repository root as the build output directory and `exit 0` as the build command (or leave the build command blank where supported).
+The site is hosted on Cloudflare at https://itsme.ayushprasad.workers.dev/. It's static, so it needs no framework or build step.
 
-Cloudflare guide: https://developers.cloudflare.com/pages/framework-guides/deploy-anything/
+The link preview tags in `index.html` use that full address, so update `og:url` and `og:image` if it changes.
