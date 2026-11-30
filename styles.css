@@ -320,7 +320,12 @@ body.cursor-label .cursor-ring::after { opacity: 1; color: var(--ink); }
 #intro { overflow: hidden; }
 /* fills the whole screen on every device (phones crop the sides; the dragon stays centred) */
 #intro .intro-clip { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 48% 50%; image-rendering: pixelated; }
-.intro-skip { position: absolute; left: 0; right: 0; bottom: 22px; text-align: center; font: 600 11px/1 var(--body); letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 255, 255, .4); }
+/* anime-subtitle caption under Shenron: white, black outline, soft shadow; fades in once he appears (script.js adds .show) */
+.intro-caption { position: absolute; left: 16px; right: 16px; bottom: 13%; z-index: 1; margin: 0; text-align: center; font: 500 clamp(26px, 4.4vw, 46px)/1.2 'Ubuntu', 'Trebuchet MS', sans-serif; color: #fff;
+  text-shadow: 2px 0 0 #000, -2px 0 0 #000, 0 2px 0 #000, 0 -2px 0 #000, 1.5px 1.5px 0 #000, -1.5px 1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px -1.5px 0 #000, 0 3px 8px rgba(0,0,0,.75);
+  opacity: 0; transform: translateY(6px); transition: opacity .45s ease, transform .45s ease; pointer-events: none; }
+.intro-caption.show { opacity: 1; transform: none; }
+.intro-skip { position: absolute; left: 0; right: 0; bottom: 22px; text-align: center; font: 600 11px/1 var(--body); letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 255, 255, .75); text-shadow: 0 0 3px #000, 0 1px 2px #000, 0 0 8px rgba(0,0,0,.8); }
 
 /* ---------- Cosmic hero background ---------- */
 .hero { position: relative; isolation: isolate; }
