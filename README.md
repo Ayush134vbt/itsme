@@ -1,4 +1,4 @@
-# Ayush Prasad — Personal Portfolio
+# Ayush Prasad: Personal Portfolio
 
 This is my personal portfolio built with plain HTML, CSS and JavaScript. It mixes a neo-brutalist layout (bold ink borders, hard drop shadows) with anime and manga touches, and includes a couple of small canvas games. No frameworks, no build step.
 
