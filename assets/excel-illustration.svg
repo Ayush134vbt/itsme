@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="A spreadsheet of injury records, a bar chart and a basketball">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="1.5"/></pattern>
+  </defs>
+  <rect width="800" height="520" fill="url(#grid)"/>
+  <!-- spreadsheet -->
+  <g transform="translate(80 80)">
+    <rect width="350" height="340" rx="16" fill="#191526" transform="translate(9 9)"/>
+    <rect width="350" height="340" rx="16" fill="#f7f2e8" stroke="#191526" stroke-width="4"/>
+    <path d="M0 16a16 16 0 0 1 16-16h318a16 16 0 0 1 16 16v40H0z" fill="#c7e86b" stroke="#191526" stroke-width="4"/>
+    <text x="20" y="37" font-family="Syne, sans-serif" font-weight="800" font-size="20" fill="#191526">injuries.xlsx</text>
+    <path d="M0 104H350M0 152H350M0 200H350M0 248H350M0 296H350M117 56V340M233 56V340" fill="none" stroke="#191526" stroke-opacity=".3" stroke-width="3"/>
+    <g fill="#191526" opacity=".7">
+      <rect x="18" y="76" width="70" height="9" rx="4"/><rect x="135" y="76" width="56" height="9" rx="4"/><rect x="251" y="76" width="78" height="9" rx="4"/>
+      <rect x="18" y="124" width="54" height="9" rx="4"/><rect x="135" y="124" width="80" height="9" rx="4"/><rect x="251" y="124" width="50" height="9" rx="4"/>
+      <rect x="18" y="220" width="82" height="9" rx="4"/><rect x="135" y="220" width="62" height="9" rx="4"/><rect x="251" y="220" width="70" height="9" rx="4"/>
+      <rect x="18" y="268" width="60" height="9" rx="4"/><rect x="135" y="268" width="74" height="9" rx="4"/><rect x="251" y="268" width="44" height="9" rx="4"/>
+    </g>
+    <rect x="0" y="152" width="350" height="48" fill="#ffe93a" stroke="#191526" stroke-width="4"/>
+  </g>
+  <!-- bar chart -->
+  <g stroke="#191526" stroke-width="4">
+    <rect x="480" y="260" width="62" height="160" fill="#03aae6"/><rect x="564" y="180" width="62" height="240" fill="#f65456"/><rect x="648" y="310" width="62" height="110" fill="#ffe93a"/>
+    <path d="M462 420H730" stroke-linecap="round" stroke-width="6"/>
+  </g>
+  <!-- basketball -->
+  <g stroke="#191526" stroke-width="5" fill="none">
+    <circle cx="660" cy="124" r="46" fill="#ff9a3d"/>
+    <path d="M614 124H706M660 78V170M628 91Q660 124 628 157M692 91Q660 124 692 157"/>
+  </g>
+</svg>

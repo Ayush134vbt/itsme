@@ -21,8 +21,10 @@ A canvas night sky with a big orange moon, scrolling mountain ridges and kid Gok
 - **Background:** a Planet Namek landscape (`assets/namek.jpg`).
 - **Heading:** a manga panel of Goku charging a ball of energy (`assets/goku.webp`), with "MY PROJECTS" in pixel lettering inside the ball. The ball glows and pulses on hover.
 - **Featured projects carousel:** one project at a time inside a panel with a wavy outline. Use the arrows, the dots, the arrow keys, or swipe on a phone. Each project is styled like a manga chapter page: chapter header, comic title, the illustration on speed lines with a sound effect, the description in a speech bubble, and the tech stack in a caption panel.
-  - Bike Sharing Demand Analysis (`assets/bike-illustration.svg`)
   - E-commerce SQL Analysis (`assets/sql-illustration.svg`)
+  - Bike Sharing Demand Analysis (`assets/bike-illustration.svg`)
+  - NBA Injury Analysis (`assets/excel-illustration.svg`)
+  - Transaction Monitoring Pipeline, in progress (`assets/tsql-illustration.svg`)
 
 ### Games ("Games if you're bored")
 - **Dino runner:** an endless runner. Press Space, Up Arrow or tap to jump.
@@ -48,13 +50,15 @@ personal_website/
     ├── bike-illustration.svg  project artwork
     ├── buildings-clouds.jpg   swirling-cloud painting
     ├── email-mailbox.jpg      email link picture
+    ├── excel-illustration.svg project artwork
     ├── goku.webp              projects heading panel
     ├── hero-clouds-tile.jpg   home background clouds
     ├── intro.png              dragon ball intro animation
     ├── linkedin-pop.svg       LinkedIn link picture
     ├── namek.jpg              projects background
     ├── og-image.jpg           link preview picture (1200×630 crop of the photo)
-    └── sql-illustration.svg   project artwork
+    ├── sql-illustration.svg   project artwork
+    └── tsql-illustration.svg  project artwork
 ```
 
 ## Running it locally
@@ -77,7 +81,7 @@ No install command or build step is required. The fonts load from Google Fonts (
 | Skills card | `index.html`, inside `<div class="intro-code">` |
 | Photo | Replace `assets/ayush.jpg` (keep the filename) |
 | Resume | Replace `assets/AyushCV.pdf` (keep the filename) |
-| Projects | `index.html`, the `<article class="fp-card manga">` blocks. Each has a chapter number, title, sound effect (`mg-sfx`), description, tags and GitHub links. The accent colour is the `--frame` value on the article. The dots are created automatically, but update the "1 of 2" text in each `aria-label` if you add or remove a project. |
+| Projects | `index.html`, the `<article class="fp-card manga">` blocks. Each has a chapter number, title, sound effect (`mg-sfx`), description, tags and GitHub links. The accent colour is the `--frame` value on the article. The dots are created automatically, but update the "1 of 4" text in each `aria-label` if you add or remove a project. |
 | "View all projects" link | `index.html`, the `fp-all` link |
 | Position of "MY PROJECTS" in the energy ball | `styles.css`, the `.goku-title` rule (`left` and `top`) |
 | Colours | CSS variables at the top of `styles.css` |
@@ -86,8 +90,10 @@ No install command or build step is required. The fonts load from Google Fonts (
 
 Project links currently point to:
 
-- `https://github.com/Ayush134vbt/bike_sharing_demand_analysis`
 - `https://github.com/Ayush134vbt/ecommerce_sql_analysis`
+- `https://github.com/Ayush134vbt/bike_sharing_demand_analysis`
+- `https://github.com/Ayush134vbt/nba_injuries_2010-2020`
+- `https://github.com/Ayush134vbt/fiu_transaction_monitoring-`
 
 ## Publishing
 
